@@ -1,0 +1,6 @@
+{
+  "name": "Arsenal 3D",
+  "description": "Dunyodagi mashhur qurol-yarog'lar va tarixiy atom eksponatlarini 360° 3D ko'rinishda qismlarga ajratish, qayta yig'ish, o'q yuklash va sinovdan o'tkazish simulyatori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
